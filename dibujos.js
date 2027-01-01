@@ -53,7 +53,7 @@ const DIBUJOS=(()=>{
     risa:['#FFE066','felices','risa','lagrimas'], amor:['#FF9CC2','amor','sonrisa','hoja'], susto:['#9DB8FF','susto','o','hoja'],
     asco:['#A5D94C','mareo','lengua','hoja'], trola:['#FFB65C','listo','sonrisa','nariz'],
   };
-  const pinta=([c,o,b,x])=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="59" r="37" fill="${c}"/><path d="M50 96a37 37 0 0 0 36-46q-6 30-44 36q-12 2-20-2q11 12 28 12z" fill="${T}" opacity=".14"/><ellipse cx="29" cy="40" rx="6" ry="4" transform="rotate(-40 29 40)" fill="#fff" opacity=".75"/>${OJOS[o]||''}${BOCAS[b]||''}${EXTRAS[x]||''}</svg>`;
+  const pinta=([c,o,b,x])=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="59" r="37" fill="${c}"/><path d="M50 96a37 37 0 0 0 36-46q-6 30-44 36q-12 2-20-2q11 12 28 12z" fill="${T}" opacity=".14"/><circle cx="50" cy="59" r="37" fill="none" ${R}/><ellipse cx="29" cy="40" rx="6" ry="4" transform="rotate(-40 29 40)" fill="#fff" opacity=".75"/>${OJOS[o]||''}${BOCAS[b]||''}${EXTRAS[x]||''}</svg>`;
   const ids=Object.keys(UVAS);
   // los avatares antiguos eran emoticonos: se les asigna siempre la misma uva
   const id=a=>UVAS[a]?a:ids[[...String(a)].reduce((n,c)=>n+c.codePointAt(0),0)%ids.length];
