@@ -1,21 +1,19 @@
-# 🍇 La última uva
+# La última uva
 
 Juego de móvil para el día después de Nochevieja. Cada uno entra por el enlace, sin cuentas.
 
-1. **Sala:** nombre, avatar y una pregunta secreta sobre anoche.
-2. **Preguntas:** salen mezcladas, se cuentan en voz alta y luego se descubre quién la escribió.
-3. **Gala:** 15 premios. Un minuto para defender candidatos, voto secreto, sobre y ganador.
-4. **Palmarés:** queda guardado y se puede mandar al grupo.
+Al entrar hay dos secciones, **Preguntas** y **Premios**. Una persona lleva la batuta: abre cada sección cuando quiere, puede parar y retomarla, y puede pasarle la batuta a otra.
 
-Quien entra primero lleva el mando. Cualquiera puede cogerlo desde el menú.
+- **Preguntas:** cada uno escribe una en secreto. Salen mezcladas, se cuentan en voz alta y luego se descubre de quién era. Al acabar se puede escribir otra ronda.
+- **Premios:** 15 premios. Un minuto para defender candidatos, voto secreto, sobre y ganador. El palmarés queda guardado.
 
 ## Estructura
 
-Web estática sin build: `index.html`, `styles.css`, `app.js`, `sw.js` (instalable).
+Web estática sin build: `index.html`, `styles.css`, `dibujos.js` (personajes e iconos), `app.js`, `sw.js` (instalable).
 Los textos de los premios están en `PREMIOS`, al principio de `app.js`.
 
 ## Base de datos
 
-`supabase/nochevieja.sql`: tablas `nochevieja_*` con RLS y sin políticas, así que la web no puede leerlas. Solo llama a funciones `nochevieja_*`, que nunca devuelven quién vota a quién.
+`supabase/` (en orden): tablas `nochevieja_*` con RLS y sin políticas, así que la web no puede leerlas. Solo llama a funciones `nochevieja_*`, que nunca devuelven quién vota a quién.
 
 La web anterior del portfolio está en la rama `portfolio-antiguo`.
