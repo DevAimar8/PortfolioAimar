@@ -9,7 +9,7 @@ Al entrar hay dos secciones, **Preguntas** y **Premios**. Una persona lleva la b
 
 ## Estructura
 
-Web estática sin build: `index.html`, `styles.css`, `dibujos.js` (personajes e iconos), `app.js`, `sw.js` (instalable).
+Web estática sin build: `index.html`, `estilo.css`, `app.js`, `sw.js` (instalable).
 Los textos de los premios están en `PREMIOS`, al principio de `app.js`.
 
 ## Base de datos
@@ -17,3 +17,5 @@ Los textos de los premios están en `PREMIOS`, al principio de `app.js`.
 `supabase/` (en orden): tablas `nochevieja_*` con RLS y sin políticas, así que la web no puede leerlas. Solo llama a funciones `nochevieja_*`, que nunca devuelven quién vota a quién.
 
 La web anterior del portfolio está en la rama `portfolio-antiguo`.
+
+Tipografías: Anton, Archivo y DSEG7 (todas con licencia SIL OFL).
